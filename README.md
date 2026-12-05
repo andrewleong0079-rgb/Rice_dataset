@@ -38,12 +38,13 @@ This project predicts **paddy (rice) productivity** for farmers using the
 | Task | Best model (chosen by CV) | Test result |
 |---|---|---|
 | Regression (yield per hectare) | Random Forest | R² = 0.48, MAE = 169 kg/ha (2.8% of the average yield) |
-| Classification (Low / Medium / High) | Decision Tree (depth 2) | Accuracy = 57% (random guess: 33%) |
+| Classification (Low / Medium / High) | KNN (Hectares + Variety) | Accuracy = 56%, macro F1 = 0.54 (random guess: 33%) |
 
 - **Farm size is the main driver of productivity:** farms of 4–6 ha produce about 6–8% more
   per hectare than farms of 1–3 ha. It accounts for about 95% of the models' feature importance.
 - Variety, agriblock, soil type and nursery type change yield per hectare by less than 1%.
-- Simple models (a depth-3 Decision Tree) perform as well as Random Forest and CatBoost.
+- Simple models (a depth-3 Decision Tree, or KNN with only Hectares + Variety) perform as well as Random Forest and CatBoost.
+- The Medium class is the hardest to predict, because the features mainly separate small farms (Low) from large farms (High).
 
 ## How to run
 
