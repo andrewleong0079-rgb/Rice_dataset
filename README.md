@@ -3,7 +3,7 @@
 AIT201 Applied Machine Learning – Group Project
 
 This project predicts **paddy (rice) productivity** for farmers using the
-[UCI Paddy Dataset](https://archive.ics.uci.edu/dataset/1186/paddy+dataset) (CC BY 4.0).
+[UCI Paddy Dataset](https://archive.ics.uci.edu/dataset/1186/paddy+dataset) (CC BY 4.0), included in this repository with credit to its source.
 
 - **Regression:** predicts yield per hectare (kg/ha), and from it the total yield (kg)
 - **Classification:** predicts whether a farm's productivity is **Low, Medium or High**
@@ -18,6 +18,7 @@ This project predicts **paddy (rice) productivity** for farmers using the
 | | 3. `regression.ipynb` – regression models (target: yield per hectare) |
 | | 4. `classification.ipynb` – classification models (Low / Medium / High) |
 | | 5. `analysis.ipynb` – overfitting, tree depth, KNN feature selection, feature importance |
+| [`code/data/`](code/data) | `paddydataset.csv` – the original dataset from UCI |
 | [`docs/`](docs) | PDF notes explaining what each notebook does and why |
 
 ## Method
@@ -54,16 +55,15 @@ pip install pandas numpy matplotlib seaborn scikit-learn catboost joblib
 
 **Steps:**
 
-1. Download `paddydataset.csv` from the
-   [UCI Paddy Dataset page](https://archive.ics.uci.edu/dataset/1186/paddy+dataset).
-2. Create a `data` folder inside `code/` and put the file there: `code/data/paddydataset.csv`.
-3. Open the notebooks in `code/` and run them in order (1 → 5) with
+1. Download or clone this repository. The original dataset is already included at
+   `code/data/paddydataset.csv`.
+2. Open the notebooks in `code/` and run them in order (1 → 5) with
    **Kernel → Restart Kernel and Run All Cells**.
    Each one takes about a minute or less.
 
 The notebooks create these folders inside `code/`:
 
-- `data/` – cleaned and model-ready datasets
+- `data/` – cleaned and model-ready datasets (next to the original file)
 - `results/` – tables (.csv) and charts (.png)
 - `models/` – the saved best models
 
