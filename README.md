@@ -19,7 +19,7 @@ This project predicts **paddy (rice) productivity** for farmers using the
 | | 4. `classification.ipynb` – classification models (Low / Medium / High) |
 | | 5. `analysis.ipynb` – overfitting, tree depth, KNN feature selection, feature importance |
 | [`code/data/`](code/data) | `paddydataset.csv` – the original dataset from UCI |
-| [`docs/`](docs) | PDF notes explaining what each notebook does and why |
+| [`docs/`](docs) | PDF notes: what each notebook does and why, a guide for the Results and Discussion, conclusion notes, and notes on the demo app |
 
 ## Method
 
