@@ -18,6 +18,7 @@ This project predicts **paddy (rice) productivity** for farmers using the
 | | 3. `regression.ipynb` – regression models (target: yield per hectare) |
 | | 4. `classification.ipynb` – classification models (Low / Medium / High) |
 | | 5. `analysis.ipynb` – overfitting, tree depth, KNN feature selection, feature importance |
+| | `app.py` – Streamlit demo app (run after the notebooks) |
 | [`code/data/`](code/data) | `paddydataset.csv` – the original dataset from UCI |
 | [`docs/`](docs) | PDF notes: what each notebook does and why, a guide for the Results and Discussion, conclusion notes, and notes on the demo app |
 
@@ -51,7 +52,7 @@ This project predicts **paddy (rice) productivity** for farmers using the
 **Requirements:** Python 3.10 or newer and Jupyter, with these packages:
 
 ```
-pip install pandas numpy matplotlib seaborn scikit-learn catboost joblib
+pip install pandas numpy matplotlib seaborn scikit-learn catboost joblib streamlit
 ```
 
 **Steps:**
@@ -67,6 +68,16 @@ The notebooks create these folders inside `code/`:
 - `data/` – cleaned and model-ready datasets (next to the original file)
 - `results/` – tables (.csv) and charts (.png)
 - `models/` – the saved best models
+
+**Demo app:** after running the notebooks, start the app from the `code/` folder:
+
+```
+cd code
+streamlit run app.py
+```
+
+It opens in the browser (http://localhost:8501). Choose a farm's size, agriblock, variety, soil type and
+nursery type to see the predicted yield per hectare, total yield and productivity class.
 
 **Note:** CatBoost uses `one_hot_max_size=10`, which makes it much faster on these
 small categorical features (on our Windows laptop: about 13 s → 0.24 s per model).
